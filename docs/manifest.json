@@ -1,0 +1,10 @@
+{
+  "name": "Trip Planner App",
+  "short_name": "TripPlanner",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F7FAFC",
+  "theme_color": "#2563EB",
+  "description": "A polished trip planner app.",
+  "icons": []
+}
